@@ -1,0 +1,1 @@
+Welcome to the puremvc-typescript-multicore-framework wiki!
